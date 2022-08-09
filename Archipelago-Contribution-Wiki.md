@@ -1,1 +1,1 @@
-# Archipelago Contribution Wiki
+# How to Contribute Documentation for Archipelago
