@@ -1,3 +1,9 @@
+Please feel free to use the example page stub  below to build out a documentation page/section.
+
+
+***
+ 
+
 # Example Documentation Page Title
 
 A brief overview of the specific functionality or workflow area that will be covered in your documentation.
