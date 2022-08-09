@@ -36,7 +36,3 @@ Please feel free to comment on this issue, share documentation requests/ideas, a
     - [Post on Archipelago Commons Google Group](https://groups.google.com/forum/#!forum/archipelago-commons)
 
 Thank you for your patience as we continue to update Archipelago's documentation.
-
-___
-
-Return to [Archipelago Documentation](index.md).
